@@ -27,7 +27,7 @@ function ModalRecord({ isOpen, onClose, userdata, Modalloading }) {
             <p><strong>Gender:</strong> {userdata.meta.gender}</p>
             <p><strong>Mobile Number:</strong> {userdata.meta.mobile}</p>
             <p><strong>Landline Number:</strong> {userdata.meta.landline}</p>
-            <p><strong>Passport</strong> 
+            <p><strong>Passport 123</strong> 
             
                 {userdata?.passport ? (
                   userdata.passport.toLowerCase().endsWith(".pdf") ? (
